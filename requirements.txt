@@ -1,0 +1,12 @@
+flask
+deepface
+tf_keras
+google-api-python-client
+google-auth-httplib2
+pillow
+pillow-heif
+numpy<2.0
+opencv-python
+python-dotenv
+requests
+retina-face
