@@ -4,7 +4,7 @@
 
 Saamna AI is a powerful web application that matches a source face against thousands of images stored in a Google Drive folder. It uses state-of-the-art Deep Learning models (`ArcFace` + `RetinaFace`) to provide forensic-level accuracy.
 
-![Saamna AI Demo](https://via.placeholder.com/800x400?text=Saamna+AI+Dashboard)
+![Saamna AI Demo](demo.png)
 
 ## 🚀 Features
 *   **True In-Memory Processing**: Images are streamed directly from Google Drive to RAM. Zero disk usage ensures privacy and speed.

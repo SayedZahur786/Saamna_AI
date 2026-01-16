@@ -1,3 +1,5 @@
+setuptools
+wheel
 flask
 deepface
 tf_keras
